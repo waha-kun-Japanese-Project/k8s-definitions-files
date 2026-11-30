@@ -21,7 +21,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: community
-          image: mohamedelsawyy/communityservice:4f9c321
+          image: mohamedelsawyy/communityservice:0527dee
           securityContext:
             allowPrivilegeEscalation: false
             capabilities:
