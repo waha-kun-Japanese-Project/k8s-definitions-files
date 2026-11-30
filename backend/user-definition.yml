@@ -21,7 +21,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: user
-          image: mohamedelsawyy/userservice:75450f9
+          image: mohamedelsawyy/userservice:4f9c321
           securityContext:
             allowPrivilegeEscalation: false
             capabilities:

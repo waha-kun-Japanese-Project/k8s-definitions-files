@@ -21,7 +21,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: map
-          image: mohamedelsawyy/mapservice:75450f9
+          image: mohamedelsawyy/mapservice:4f9c321
           securityContext:
             allowPrivilegeEscalation: false
             capabilities:
